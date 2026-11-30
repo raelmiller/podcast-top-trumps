@@ -1493,5 +1493,18 @@
     "transportList": "car, walking",
     "bedTime": 23.5,
     "coffees": 1
+  },
+  {
+    "id": 694,
+    "episode": 694,
+    "guest": "Rachel Parris",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Rachel_Parris_in_2021.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "wakeTime": 7.0,
+    "exoticFood": "Moroccan tomatoey beefy soup",
+    "exoticScore": 32,
+    "transportModes": 2,
+    "transportList": "walking, car",
+    "bedTime": 24.0,
+    "coffees": 3
   }
 ]
