@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-30T19:58:44.873854+00:00",
-  "total": 7,
-  "new": 2,
+  "generated": "2026-12-02T03:52:41.187780+00:00",
+  "total": 8,
+  "new": 1,
   "matches": [
     {
       "company": "Pleo",
@@ -103,7 +103,7 @@
       "role_priority": 2,
       "seniority": "director+",
       "loc_note": "",
-      "is_new": true
+      "is_new": false
     },
     {
       "company": "Okta",
@@ -123,7 +123,7 @@
       "role_priority": 1,
       "seniority": "director+",
       "loc_note": "",
-      "is_new": true
+      "is_new": false
     },
     {
       "company": "Spotify",
@@ -144,6 +144,27 @@
       "seniority": "manager",
       "loc_note": "",
       "is_new": false
+    },
+    {
+      "company": "Wise",
+      "company_tier": "C",
+      "ats": "smartrecruiters",
+      "id": "Wise:smartrecruiters:744000164527259",
+      "title": "Revenue Operations Manager - Wise Platform",
+      "location": "London, gb",
+      "url": "https://jobs.smartrecruiters.com/wise/744000164527259",
+      "department": "",
+      "posted": "2026-12-01T10:44:06.006Z",
+      "sector": "FX / International payments",
+      "hq": "London (HQ)",
+      "size": "3,000\u20134,000",
+      "stage": "Public",
+      "co_notes": "London HQ",
+      "role_tier": "RevOps",
+      "role_priority": 1,
+      "seniority": "manager",
+      "loc_note": "",
+      "is_new": true
     }
   ]
 }
