@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-03T08:33:11.735596+00:00",
-  "total": 8,
+  "generated": "2026-12-04T15:37:53.159697+00:00",
+  "total": 7,
   "new": 0,
   "matches": [
     {
@@ -101,26 +101,6 @@
       "co_notes": "London HQ; UK challenger bank",
       "role_tier": "Sales Ops",
       "role_priority": 2,
-      "seniority": "director+",
-      "loc_note": "",
-      "is_new": false
-    },
-    {
-      "company": "Okta",
-      "company_tier": "C",
-      "ats": "greenhouse",
-      "id": "Okta:greenhouse:8415493",
-      "title": "Director of Strategic Projects \u2013 Global Revenue Strategy & Operations",
-      "location": "Georgia Remote",
-      "url": "https://www.okta.com/company/careers/opportunity/8415493?gh_jid=8415493",
-      "department": "Business Operations-150",
-      "posted": "2026-12-03T01:27:25-05:00",
-      "sector": "Identity / Security",
-      "hq": "San Francisco / London",
-      "size": "6,000+",
-      "stage": "Public",
-      "role_tier": "RevOps",
-      "role_priority": 1,
       "seniority": "director+",
       "loc_note": "",
       "is_new": false
