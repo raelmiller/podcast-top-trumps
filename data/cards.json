@@ -1506,5 +1506,31 @@
     "transportList": "walking, car",
     "bedTime": 24.0,
     "coffees": 3
+  },
+  {
+    "id": 696,
+    "episode": 696,
+    "guest": "Killian Sundermann",
+    "photo": null,
+    "wakeTime": 7.5,
+    "exoticFood": "Linguine with feta cheese",
+    "exoticScore": 28,
+    "transportModes": 2,
+    "transportList": "cycling, walking",
+    "bedTime": 27,
+    "coffees": 2
+  },
+  {
+    "id": 697,
+    "episode": 697,
+    "guest": "WDWDY #98.1: Banter Cheeses (David's Yesterday)",
+    "photo": null,
+    "wakeTime": 7.5,
+    "exoticFood": "home cooking",
+    "exoticScore": 30,
+    "transportModes": 2,
+    "transportList": null,
+    "bedTime": 23.0,
+    "coffees": 2
   }
 ]
