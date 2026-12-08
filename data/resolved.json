@@ -2469,5 +2469,17 @@
     "hq": "New York / Nottingham",
     "size": "1,200\u20131,500",
     "stage": "Late (PE)"
+  },
+  "Revolut": {
+    "ats": "personio",
+    "token": "revolut",
+    "jobs": 3,
+    "source": "probe",
+    "tier": "B",
+    "sector": "Neobank / Fintech",
+    "hq": "London (HQ)",
+    "size": "8,000+",
+    "stage": "Pre-IPO",
+    "co_notes": "London HQ; aggressive scaling"
   }
 }

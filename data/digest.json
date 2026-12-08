@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T20:28:32.019909+00:00",
+  "generated": "2026-12-08T19:19:29.829549+00:00",
   "total": 8,
   "new": 1,
   "matches": [
@@ -22,7 +22,7 @@
       "role_priority": 1,
       "seniority": "manager",
       "loc_note": "location unknown",
-      "is_new": true
+      "is_new": false
     },
     {
       "company": "Pleo",
@@ -42,27 +42,6 @@
       "role_priority": 1,
       "seniority": "manager",
       "loc_note": "location unknown",
-      "is_new": false
-    },
-    {
-      "company": "Cognism",
-      "company_tier": "A",
-      "ats": "greenhouse",
-      "id": "Cognism:greenhouse:4930509101",
-      "title": "VP, Revenue Operations",
-      "location": "London",
-      "url": "https://www.cognism.com/careers?gh_jid=4930509101#open_roles",
-      "department": "Revenue Operations",
-      "posted": "2026-12-07T08:50:51-05:00",
-      "sector": "Sales intelligence",
-      "hq": "London (HQ)",
-      "size": "500\u2013700",
-      "stage": "Late",
-      "co_notes": "London HQ; GTM-native",
-      "role_tier": "RevOps",
-      "role_priority": 1,
-      "seniority": "unspecified",
-      "loc_note": "",
       "is_new": false
     },
     {
@@ -125,6 +104,26 @@
       "seniority": "director+",
       "loc_note": "",
       "is_new": false
+    },
+    {
+      "company": "Twilio",
+      "company_tier": "C",
+      "ats": "greenhouse",
+      "id": "Twilio:greenhouse:8460569",
+      "title": "RevOps Business Automation Manager (AI Workflows & GTM Systems)",
+      "location": "Remote - US",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8460569",
+      "department": "Sales Operations",
+      "posted": "2026-12-08T13:32:17-05:00",
+      "sector": "CPaaS",
+      "hq": "San Francisco / London",
+      "size": "5,000+",
+      "stage": "Public",
+      "role_tier": "RevOps",
+      "role_priority": 1,
+      "seniority": "manager",
+      "loc_note": "",
+      "is_new": true
     },
     {
       "company": "Spotify",
