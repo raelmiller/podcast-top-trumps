@@ -52,6 +52,23 @@ def main():
     if dupes:
         sys.exit(f"ERROR: duplicate episode ids: {sorted(dupes)}")
 
+    # A midweek show is not a guest card; the probe once let two through.
+    junk = [f"{c['id']} {c['guest']!r}" for c in cards
+            if "WDWDY" in str(c.get("guest", "")).upper()]
+    if junk:
+        sys.exit("ERROR: these are not guest episodes: " + ", ".join(junk))
+
+    # The count and the named modes are shown on the same card, so a
+    # disagreement is visible to players.
+    mismatched = []
+    for c in cards:
+        named = [m for m in str(c.get("transportList") or "").split(",") if m.strip()]
+        if named and len(named) != c.get("transportModes"):
+            mismatched.append(
+                f"{c['guest']!r} says {c.get('transportModes')} but names {len(named)}")
+    if mismatched:
+        sys.exit("ERROR: transport count disagrees with the list: " + "; ".join(mismatched))
+
     photos = sum(1 for c in cards if c.get("photo"))
     print(f"Deck OK — {len(cards)} cards, {photos} with photos")
 

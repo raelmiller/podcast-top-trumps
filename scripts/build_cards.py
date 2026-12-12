@@ -112,9 +112,11 @@ Extract these statistics from the transcript. For each field:
   Use the WHOLE range and commit to the extremes. If it is a British staple, give it a
   single-digit or teens score — do not hedge toward the middle.
   Integer. Use null if no food mentioned.
-- transportModes: number of DISTINCT transport types used (car, tube, walk, cycle, taxi, train, plane, bus, etc). Integer.
+- transportList: comma-separated list of the DISTINCT transport types used, e.g. "car, tube, walking".
+  Null only if they did not travel at all.
+- transportModes: how many types are in transportList. These two MUST agree: if transportList names
+  three things, transportModes is 3. Do not count a mode you cannot name in the list.
   Only return 0 if they explicitly say they didn't leave the house.
-- transportList: brief comma-separated list of the actual transport types used, e.g. "car, tube, walking". Null if none.
 - bedTime: the time they went to sleep, as decimal hours since midnight. Use >24 for after midnight (e.g. 25.5 = 1:30am).
 - coffees: total coffees AND teas drunk. Integer. Only return 0 if they explicitly say they had none.
 
@@ -315,9 +317,16 @@ def probe_new_episodes(session, known_ids, span=12, stop_after=6):
                 break
             continue
         misses = 0
+        entry = {"id": ep_id, "title": title or f"Episode {ep_id}",
+                 "episode_type": "interview"}
+        # The listing's entries are filtered before the probe runs, so a probed
+        # one has to be checked here or a midweek show becomes a guest card.
+        if should_skip(entry):
+            print(f"  ep {ep_id}: not a guest episode — {title!r}")
+            time.sleep(1)
+            continue
         print(f"  ep {ep_id}: found — {title!r} ({len(transcript)} chars)")
-        found.append({"id": ep_id, "title": title or f"Episode {ep_id}",
-                      "episode_type": "interview"})
+        found.append(entry)
         time.sleep(1)
     if not found:
         print("  nothing new past the listing")

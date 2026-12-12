@@ -358,7 +358,7 @@
     "wakeTime": 7.5,
     "exoticFood": "Huevos rancheros",
     "exoticScore": 52,
-    "transportModes": 4,
+    "transportModes": 3,
     "transportList": "taxi, train, car",
     "bedTime": 26,
     "coffees": 2
@@ -592,7 +592,7 @@
     "wakeTime": 6.5,
     "exoticFood": "oat flat white coffee",
     "exoticScore": 8,
-    "transportModes": 3,
+    "transportModes": 2,
     "transportList": "car, walking",
     "bedTime": 23.5,
     "coffees": 2
@@ -644,7 +644,7 @@
     "wakeTime": 6.75,
     "exoticFood": "Turkish eggs",
     "exoticScore": 52,
-    "transportModes": 3,
+    "transportModes": 2,
     "transportList": "car, walking",
     "bedTime": 23.5,
     "coffees": 0
@@ -657,7 +657,7 @@
     "wakeTime": 7,
     "exoticFood": "chicken legs",
     "exoticScore": 20,
-    "transportModes": 3,
+    "transportModes": 2,
     "transportList": "car, walking",
     "bedTime": 26,
     "coffees": 1
@@ -748,7 +748,7 @@
     "wakeTime": 8.42,
     "exoticFood": "lemon Kit Kat",
     "exoticScore": 25,
-    "transportModes": 3,
+    "transportModes": 2,
     "transportList": "car, plane",
     "bedTime": 24,
     "coffees": 2
@@ -1138,7 +1138,7 @@
     "wakeTime": 7.25,
     "exoticFood": "Paneer 65 with cheesy dosa and malai kofta at Sankalp Indian restaurant",
     "exoticScore": 64,
-    "transportModes": 3,
+    "transportModes": 2,
     "transportList": "car, walking",
     "bedTime": 25.5,
     "coffees": 0
@@ -1164,7 +1164,7 @@
     "wakeTime": 5,
     "exoticFood": "burrito with Valentina sauce",
     "exoticScore": 36,
-    "transportModes": 3,
+    "transportModes": 2,
     "transportList": "car, walking",
     "bedTime": 23.5,
     "coffees": 1
@@ -1294,7 +1294,7 @@
     "wakeTime": 7,
     "exoticFood": "lamb massaman curry",
     "exoticScore": 26,
-    "transportModes": 5,
+    "transportModes": 4,
     "transportList": "Uber, train, tube, walking",
     "bedTime": 25.75,
     "coffees": 2
@@ -1346,7 +1346,7 @@
     "wakeTime": 6.3,
     "exoticFood": "Teriyaki beef with edamame beans, kimchi, and cauliflower rice from Wagamama",
     "exoticScore": 28,
-    "transportModes": 3,
+    "transportModes": 2,
     "transportList": "car, walking",
     "bedTime": 23.5,
     "coffees": 3
@@ -1482,29 +1482,16 @@
     "coffees": 2
   },
   {
-    "id": 693,
-    "episode": 693,
-    "guest": "WDWDY #96.1: Huel-y Lewis and the News (David's Yesterday)",
-    "photo": null,
-    "wakeTime": 9,
-    "exoticFood": "Doherty whiskey",
-    "exoticScore": 18,
-    "transportModes": 2,
-    "transportList": "car, walking",
-    "bedTime": 23.5,
-    "coffees": 1
-  },
-  {
     "id": 694,
     "episode": 694,
     "guest": "Rachel Parris",
     "photo": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Rachel_Parris_in_2021.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "wakeTime": 7.0,
+    "wakeTime": 7,
     "exoticFood": "Moroccan tomatoey beefy soup",
     "exoticScore": 32,
     "transportModes": 2,
     "transportList": "walking, car",
-    "bedTime": 24.0,
+    "bedTime": 24,
     "coffees": 3
   },
   {
@@ -1518,19 +1505,6 @@
     "transportModes": 2,
     "transportList": "cycling, walking",
     "bedTime": 27,
-    "coffees": 2
-  },
-  {
-    "id": 697,
-    "episode": 697,
-    "guest": "WDWDY #98.1: Banter Cheeses (David's Yesterday)",
-    "photo": null,
-    "wakeTime": 7.5,
-    "exoticFood": "home cooking",
-    "exoticScore": 30,
-    "transportModes": 2,
-    "transportList": null,
-    "bedTime": 23.0,
     "coffees": 2
   }
 ]

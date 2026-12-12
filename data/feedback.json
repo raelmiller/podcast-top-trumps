@@ -168,7 +168,7 @@
   },
   {
     "id": "-P7QE97dpFdkbrwJZL_t",
-    "status": "pending",
+    "status": "accepted",
     "at": "2026-11-27T04:21:28.232Z",
     "episode": 662,
     "guest": "Tom Ballard",
@@ -185,6 +185,8 @@
       "transportModes": 5,
       "wakeTime": 7
     },
-    "deck": "1J3MW63-115"
+    "deck": "1J3MW63-115",
+    "decidedAt": "2026-12-12",
+    "decision": "Right, and it was systemic: 9 of 113 cards had the count one higher than the list. Aligned every count to the modes actually named, since the list is the concrete evidence. The extractor now has to make the two agree, and the deck check rejects a mismatch."
   }
 ]
