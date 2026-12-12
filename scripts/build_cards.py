@@ -311,9 +311,14 @@ def probe_new_episodes(session, known_ids, span=12, stop_after=6):
                 break
             continue
         if len(transcript) < 5000:
+            # Name what was there: an episode whose transcript is not up yet
+            # looks identical to an id with nothing behind it otherwise.
+            if title:
+                print(f"  ep {ep_id}: {title!r} — transcript not usable yet "
+                      f"({len(transcript)} chars)")
             misses += 1
             if misses >= stop_after:
-                print(f"  stopping after {stop_after} ids with no transcript")
+                print(f"  stopping after {stop_after} ids with no usable transcript")
                 break
             continue
         misses = 0
