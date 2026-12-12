@@ -311,9 +311,13 @@ def probe_new_episodes(session, known_ids, span=12, stop_after=6):
                 break
             continue
         if len(transcript) < 5000:
-            # Name what was there: an episode whose transcript is not up yet
-            # looks identical to an id with nothing behind it otherwise.
-            if title:
+            # Tell the two cases apart. An id with no episode behind it serves
+            # the archive listing page; a real episode whose transcript is not
+            # up yet serves its own page. Both still count as a miss, because
+            # ids are not contiguous and a later one can be real.
+            if "episode archive" in title.lower():
+                print(f"  ep {ep_id}: no episode at this id")
+            elif title:
                 print(f"  ep {ep_id}: {title!r} — transcript not usable yet "
                       f"({len(transcript)} chars)")
             misses += 1
