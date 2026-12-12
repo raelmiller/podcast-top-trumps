@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-12T00:08:25.011533+00:00",
-  "total": 7,
+  "generated": "2026-12-12T22:58:33.958255+00:00",
+  "total": 6,
   "new": 0,
   "matches": [
     {
@@ -81,27 +81,6 @@
       "role_tier": "RevOps",
       "role_priority": 1,
       "seniority": "manager",
-      "loc_note": "",
-      "is_new": false
-    },
-    {
-      "company": "Monzo",
-      "company_tier": "B",
-      "ats": "greenhouse",
-      "id": "Monzo:greenhouse:8213285",
-      "title": "Senior Director, Commercial Operations",
-      "location": "London",
-      "url": "https://job-boards.greenhouse.io/monzo/jobs/8213285",
-      "department": "Operations",
-      "posted": "2026-11-30T08:29:51-05:00",
-      "sector": "Neobank",
-      "hq": "London (HQ)",
-      "size": "2,000\u20132,500",
-      "stage": "Late",
-      "co_notes": "London HQ; UK challenger bank",
-      "role_tier": "Sales Ops",
-      "role_priority": 2,
-      "seniority": "director+",
       "loc_note": "",
       "is_new": false
     },
