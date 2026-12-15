@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-13T22:32:36.818966+00:00",
+  "generated": "2026-12-15T03:06:06.779594+00:00",
   "total": 6,
-  "new": 0,
+  "new": 1,
   "matches": [
     {
       "company": "Synthesia",
@@ -25,24 +25,25 @@
       "is_new": false
     },
     {
-      "company": "Pleo",
-      "company_tier": "A",
-      "ats": "ashby",
-      "id": "Pleo:ashby:13a96e9a-2a4b-43ef-b4eb-d417b48c4da8",
-      "title": "Technical Program Manager, Revenue Operations",
-      "location": "",
-      "url": "https://jobs.ashbyhq.com/pleo/13a96e9a-2a4b-43ef-b4eb-d417b48c4da8",
-      "department": "",
-      "posted": "",
-      "sector": "Spend management",
+      "company": "Trustpilot",
+      "company_tier": "B",
+      "ats": "greenhouse",
+      "id": "Trustpilot:greenhouse:8416561",
+      "title": "Director GTM & Revenue Operations",
+      "location": "Copenhagen, London",
+      "url": "https://corporate.trustpilot.com/careers/job/8416561?gh_jid=8416561",
+      "department": "Commercial",
+      "posted": "2026-12-14T15:30:13-05:00",
+      "sector": "Reviews / trust",
       "hq": "Copenhagen / London",
       "size": "900\u20131,200",
-      "stage": "Late",
+      "stage": "Public",
+      "co_notes": "London office; public",
       "role_tier": "RevOps",
       "role_priority": 1,
-      "seniority": "manager",
-      "loc_note": "location unknown",
-      "is_new": false
+      "seniority": "director+",
+      "loc_note": "",
+      "is_new": true
     },
     {
       "company": "Sigma Computing",
