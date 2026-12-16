@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-15T03:06:06.779594+00:00",
-  "total": 6,
+  "generated": "2026-12-16T02:51:14.283384+00:00",
+  "total": 8,
   "new": 1,
   "matches": [
     {
@@ -43,7 +43,7 @@
       "role_priority": 1,
       "seniority": "director+",
       "loc_note": "",
-      "is_new": true
+      "is_new": false
     },
     {
       "company": "Sigma Computing",
@@ -79,6 +79,46 @@
       "hq": "Kirkland WA",
       "size": "200\u2013400",
       "stage": "Growth",
+      "role_tier": "RevOps",
+      "role_priority": 1,
+      "seniority": "manager",
+      "loc_note": "",
+      "is_new": false
+    },
+    {
+      "company": "Chainguard",
+      "company_tier": "B",
+      "ats": "greenhouse",
+      "id": "Chainguard:greenhouse:4736287006",
+      "title": "GTM Strategy and Operations, Senior Manager",
+      "location": "Remote - US",
+      "url": "https://job-boards.greenhouse.io/chainguard/jobs/4736287006",
+      "department": "GTM Strategy & Ops",
+      "posted": "2026-12-15T13:33:50-05:00",
+      "sector": "Supply chain security",
+      "hq": "Kirkland WA",
+      "size": "200\u2013400",
+      "stage": "Growth",
+      "role_tier": "GTM Strategy",
+      "role_priority": 3,
+      "seniority": "manager",
+      "loc_note": "",
+      "is_new": true
+    },
+    {
+      "company": "Qualtrics",
+      "company_tier": "C",
+      "ats": "greenhouse",
+      "id": "Qualtrics:greenhouse:8264863",
+      "title": "Principal Analyst II, Revenue Operations",
+      "location": "London",
+      "url": "https://www.qualtrics.com/careers/us/en/job/8264863?gh_jid=8264863",
+      "department": "GTM Enablement",
+      "posted": "2026-12-15T10:04:29-05:00",
+      "sector": "Experience management",
+      "hq": "Provo / London",
+      "size": "5,000+",
+      "stage": "Private (PE)",
       "role_tier": "RevOps",
       "role_priority": 1,
       "seniority": "manager",
