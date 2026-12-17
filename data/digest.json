@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-16T17:49:12.240561+00:00",
-  "total": 8,
+  "generated": "2026-12-17T14:04:15.753212+00:00",
+  "total": 7,
   "new": 0,
   "matches": [
     {
@@ -59,26 +59,6 @@
       "hq": "San Francisco",
       "size": "300\u2013500",
       "stage": "Late",
-      "role_tier": "RevOps",
-      "role_priority": 1,
-      "seniority": "manager",
-      "loc_note": "",
-      "is_new": false
-    },
-    {
-      "company": "Chainguard",
-      "company_tier": "B",
-      "ats": "greenhouse",
-      "id": "Chainguard:greenhouse:4726566006",
-      "title": "Staff Revenue Operations Manager, EMEA",
-      "location": "Remote - US",
-      "url": "https://job-boards.greenhouse.io/chainguard/jobs/4726566006",
-      "department": "GTM Strategy & Ops",
-      "posted": "2026-11-20T14:50:55-05:00",
-      "sector": "Supply chain security",
-      "hq": "Kirkland WA",
-      "size": "200\u2013400",
-      "stage": "Growth",
       "role_tier": "RevOps",
       "role_priority": 1,
       "seniority": "manager",
