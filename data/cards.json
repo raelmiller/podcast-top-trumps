@@ -1506,5 +1506,18 @@
     "transportList": "cycling, walking",
     "bedTime": 27,
     "coffees": 2
+  },
+  {
+    "id": 698,
+    "episode": 698,
+    "guest": "Ed Byrne",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/EdByrne-byPhilipRomano.jpg/500px-EdByrne-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "wakeTime": 10.75,
+    "exoticFood": "Pommes Anna (matchstick potatoes fried in infused beef fat)",
+    "exoticScore": 48,
+    "transportModes": 1,
+    "transportList": "car",
+    "bedTime": 24.5,
+    "coffees": 1
   }
 ]
