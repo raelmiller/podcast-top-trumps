@@ -188,5 +188,47 @@
     "deck": "1J3MW63-115",
     "decidedAt": "2026-12-12",
     "decision": "Right, and it was systemic: 9 of 113 cards had the count one higher than the list. Aligned every count to the modes actually named, since the list is the concrete evidence. The extractor now has to make the two agree, and the deck check rejects a mismatch."
+  },
+  {
+    "id": "-P9g0PoH6p8wm6CgtsmM",
+    "status": "pending",
+    "at": "2026-12-25T07:06:22.865Z",
+    "episode": 516,
+    "guest": "Chris Addison",
+    "field": "exoticScore",
+    "suggested": "52",
+    "reason": "Emma Doran has 52 for Turkish Eggs, which I think is pretty much the same as Shaksuka??? PS LOVE THIS GAME!!! Day saver, I am home alone for Christmas!!",
+    "from": "Karen (LIFER)",
+    "current": {
+      "bedTime": 23.08,
+      "coffees": 1,
+      "exoticFood": "Shakshuka",
+      "exoticScore": 36,
+      "hasPhoto": true,
+      "transportModes": 3,
+      "wakeTime": 4.63
+    },
+    "deck": "16LQN3U-117"
+  },
+  {
+    "id": "-P9g3lf9Ff_nMWrsFHsB",
+    "status": "pending",
+    "at": "2026-12-25T07:21:02.794Z",
+    "episode": 431,
+    "guest": "Josh Widdicombe",
+    "field": "transportModes",
+    "suggested": "3",
+    "reason": "Metro, train and add walking",
+    "from": "Karen :o)",
+    "current": {
+      "bedTime": 23.5,
+      "coffees": 1,
+      "exoticFood": "veggie poke bowl",
+      "exoticScore": 42,
+      "hasPhoto": true,
+      "transportModes": 2,
+      "wakeTime": 8
+    },
+    "deck": "16LQN3U-117"
   }
 ]
