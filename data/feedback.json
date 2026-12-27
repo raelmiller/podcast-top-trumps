@@ -191,7 +191,7 @@
   },
   {
     "id": "-P9g0PoH6p8wm6CgtsmM",
-    "status": "pending",
+    "status": "accepted",
     "at": "2026-12-25T07:06:22.865Z",
     "episode": 516,
     "guest": "Chris Addison",
@@ -208,7 +208,10 @@
       "transportModes": 3,
       "wakeTime": 4.63
     },
-    "deck": "16LQN3U-117"
+    "deck": "16LQN3U-117",
+    "newScore": 52,
+    "decidedAt": "2026-12-27",
+    "decision": "Accepted. Shakshuka and Turkish eggs are the same class of dish and could not sit 16 points apart; the owner chose to level them at 52 rather than bring the eggs down."
   },
   {
     "id": "-P9g3lf9Ff_nMWrsFHsB",
