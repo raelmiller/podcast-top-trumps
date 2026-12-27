@@ -566,8 +566,8 @@
     "wakeTime": 8,
     "exoticFood": "veggie poke bowl",
     "exoticScore": 42,
-    "transportModes": 2,
-    "transportList": "metro, train",
+    "transportModes": 3,
+    "transportList": "metro, train, walking",
     "bedTime": 23.5,
     "coffees": 1
   },

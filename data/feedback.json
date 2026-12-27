@@ -212,7 +212,7 @@
   },
   {
     "id": "-P9g3lf9Ff_nMWrsFHsB",
-    "status": "pending",
+    "status": "accepted",
     "at": "2026-12-25T07:21:02.794Z",
     "episode": 431,
     "guest": "Josh Widdicombe",
@@ -229,6 +229,9 @@
       "transportModes": 2,
       "wakeTime": 8
     },
-    "deck": "16LQN3U-117"
+    "deck": "16LQN3U-117",
+    "newScore": 3,
+    "decidedAt": "2026-12-27",
+    "decision": "Accepted. Walking was missing from the list; added it and the count follows at 3. Not independently verified — taken on the submitter's listening."
   }
 ]
