@@ -44,13 +44,17 @@ venue is, on a curve centred near 42.
 
 | Band | What belongs there |
 |------|--------------------|
-| 1–10 | Truly plain — tea, toast, a slushy |
-| 11–25 | Simple everyday food and chains — pasta bake, Pret, KFC, chippy tea |
-| 26–40 | World food naturalised in Britain — tikka masala, Thai green curry, kebab |
-| 41–55 | Independent restaurant cooking, or ambitious cooking at home |
-| 56–70 | Specialist ingredients or real skill; upmarket dining |
-| 71–85 | Rare ingredients and/or near-Michelin venues |
-| 86–100 | Luxury, then once-in-a-lifetime |
+| 1–18 | Truly plain — tea, toast, a slushy |
+| 19–41 | Simple everyday food and chains — pasta bake, Pret, KFC, chippy tea |
+| 42–58 | World food naturalised in Britain — tikka masala 52, Thai green curry, kebab |
+| 59–73 | Independent restaurant cooking, or ambitious cooking at home |
+| 74–86 | Specialist ingredients or real skill; upmarket dining |
+| 87–96 | Rare ingredients and/or near-Michelin venues |
+| 97–100 | Once-in-a-lifetime |
+
+A **typical** episode scores around 50: a takeaway curry is an ordinary day, not a
+low one. The deck was recalibrated in Dec 2026 — every card moved through one
+monotonic lift that preserved the existing order and put the median on 50.
 
 Cooking at home is **not** a penalty: judge the dish on its scarcity,
 ingredients and effort. The restaurant distinction only separates basic meals.
@@ -61,9 +65,9 @@ effort, no freshness. This applies however the guest phrases it: "leftovers",
 cold pizza for breakfast.
 
 Score the dish as if fresh, then take roughly a third off. Rarity still counts,
-so do not flatten everything into one low band: Pizza Hut leftovers 14 against
-~20 fresh, leftover beef and black bean 18 against 35, leftover Georgian
-khachapuri 35 against ~50, because the cuisine is rare either way. Note it in
+so do not flatten everything into one low band: Pizza Hut leftovers 25 against
+~36 fresh, leftover beef and black bean 31 against 52, leftover Georgian
+khachapuri 52 against ~68, because the cuisine is rare either way. Note it in
 `exoticFood` so the score explains itself.
 
 ## Updating episodes
