@@ -63,9 +63,12 @@ Extract these statistics from the transcript. For each field:
   to a British eater, and (b) how expensive/high-end the place serving it is. A humble dish at
   a very good restaurant scores up; a fancy-sounding cuisine from a high-street takeaway does not.
 
-    1-18   Only the truly plain: tea, coffee, a slushy, Bacardi and Coke, toast, cereal
-    19-41  Simple everyday food, wherever it was made: tuna pasta bake, a sandwich,
-           chain grab-and-go (Pret / Leon / Greggs / KFC / Nando's), full English, chippy tea
+    1-25   Plain food and drink, nothing done to it beyond heating: tea, coffee, a slushy,
+           Bacardi and Coke, toast, cereal, a biscuit or chocolate bar, a croissant, a juice,
+           chippy chips. A drink or a single item of confectionery belongs here however
+           it is described.
+    26-41  Simple everyday meals, wherever they were made: tuna pasta bake, a sandwich,
+           chain grab-and-go (Pret / Leon / Greggs / KFC / Nando's), full English, meal-kit box
     42-58  Familiar world food naturalised in Britain, or competent everyday cooking:
            chicken tikka masala = 52, Thai green curry, sweet and sour chicken balls,
            doner kebab, burrito, supermarket sushi, chain pizzeria, a roast, pasta alla vodka.

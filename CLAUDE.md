@@ -44,8 +44,8 @@ venue is, on a curve centred near 42.
 
 | Band | What belongs there |
 |------|--------------------|
-| 1–18 | Truly plain — tea, toast, a slushy |
-| 19–41 | Simple everyday food and chains — pasta bake, Pret, KFC, chippy tea |
+| 1–25 | Plain food and drink — tea, toast, a slushy, a biscuit, a croissant, a juice |
+| 26–41 | Simple everyday meals and chains — pasta bake, Pret, KFC, full English |
 | 42–58 | World food naturalised in Britain — tikka masala 52, Thai green curry, kebab |
 | 59–73 | Independent restaurant cooking, or ambitious cooking at home |
 | 74–86 | Specialist ingredients or real skill; upmarket dining |
