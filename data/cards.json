@@ -1519,5 +1519,31 @@
     "transportList": "car",
     "bedTime": 24.5,
     "coffees": 1
+  },
+  {
+    "id": 700,
+    "episode": 700,
+    "guest": "Nick Helm",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Nick_Helm_2017.jpg/500px-Nick_Helm_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "wakeTime": 8,
+    "exoticFood": "Covent Garden chicken soup with romaine lettuce and French dressing",
+    "exoticScore": 18,
+    "transportList": null,
+    "transportModes": 0,
+    "bedTime": 25.5,
+    "coffees": 1
+  },
+  {
+    "id": 702,
+    "episode": 702,
+    "guest": "Cormac Sinnott",
+    "photo": null,
+    "wakeTime": 10.5,
+    "exoticFood": "Burrito bowl from Pablo Picante",
+    "exoticScore": 28,
+    "transportModes": 3,
+    "transportList": "bus, taxi, walking",
+    "bedTime": 26,
+    "coffees": 1
   }
 ]
