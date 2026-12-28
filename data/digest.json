@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-27T14:14:37.227157+00:00",
-  "total": 9,
-  "new": 0,
+  "generated": "2026-12-28T17:31:08.059976+00:00",
+  "total": 11,
+  "new": 2,
   "matches": [
     {
       "company": "Pleo",
@@ -104,6 +104,46 @@
       "seniority": "manager",
       "loc_note": "",
       "is_new": false
+    },
+    {
+      "company": "n8n",
+      "company_tier": "B",
+      "ats": "ashby",
+      "id": "n8n:ashby:a507eaef-98fd-4798-b233-5260eadd57e9",
+      "title": "GTM Strategy & Operations Manager, EMEA",
+      "location": "",
+      "url": "https://jobs.ashbyhq.com/n8n/a507eaef-98fd-4798-b233-5260eadd57e9",
+      "department": "",
+      "posted": "",
+      "sector": "Workflow automation",
+      "hq": "Berlin",
+      "size": "200\u2013400",
+      "stage": "Growth",
+      "role_tier": "GTM Strategy",
+      "role_priority": 3,
+      "seniority": "manager",
+      "loc_note": "location unknown",
+      "is_new": true
+    },
+    {
+      "company": "n8n",
+      "company_tier": "B",
+      "ats": "ashby",
+      "id": "n8n:ashby:9f0b9aa8-d6d2-4284-b09a-440300db797b",
+      "title": "GTM Strategy & Operations Manager, Post-Sales",
+      "location": "",
+      "url": "https://jobs.ashbyhq.com/n8n/9f0b9aa8-d6d2-4284-b09a-440300db797b",
+      "department": "",
+      "posted": "",
+      "sector": "Workflow automation",
+      "hq": "Berlin",
+      "size": "200\u2013400",
+      "stage": "Growth",
+      "role_tier": "GTM Strategy",
+      "role_priority": 3,
+      "seniority": "manager",
+      "loc_note": "location unknown",
+      "is_new": true
     },
     {
       "company": "Chainguard",
