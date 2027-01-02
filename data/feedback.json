@@ -236,5 +236,26 @@
     "newScore": 3,
     "decidedAt": "2026-12-27",
     "decision": "Accepted. Walking was missing from the list; added it and the count follows at 3. Not independently verified — taken on the submitter's listening."
+  },
+  {
+    "id": "-PAIUcReu_rr5yDu14z4",
+    "status": "pending",
+    "at": "2027-01-01T23:03:34.441Z",
+    "episode": 463,
+    "guest": "Jonathan Wilson",
+    "field": "other",
+    "suggested": "Photo is not him",
+    "reason": null,
+    "from": null,
+    "current": {
+      "bedTime": 24.5,
+      "coffees": 1,
+      "exoticFood": "linguine alla carbonara at Italian restaurant in Bodø",
+      "exoticScore": 71,
+      "hasPhoto": true,
+      "transportModes": 4,
+      "wakeTime": 0.5
+    },
+    "deck": "1O1J8QW-119"
   }
 ]
